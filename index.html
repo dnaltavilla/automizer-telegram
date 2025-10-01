@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generatore per Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Generatore per Bot</h1>
+        
+        <div id="bulkLoadContainer">
+            <h2>Caricamento Multiplo</h2>
+            <p>Incolla le liste qui sotto. Ogni voce deve essere su una nuova riga.</p>
+            <div class="bulk-columns">
+                <div>
+                    <label for="bulkTitles">Lista Titoli:</label>
+                    <textarea id="bulkTitles" placeholder="Titolo 1&#10;Titolo 2"></textarea>
+                </div>
+                <div>
+                    <label for="bulkLinks">Lista Link:</label>
+                    <textarea id="bulkLinks" placeholder="https://link1.com&#10;https://link2.com"></textarea>
+                </div>
+            </div>
+            <button id="processBulkBtn" class="btn">Aggiungi alla Lista</button>
+        </div>
+
+        <hr>
+
+        <div class="form-group">
+            <label for="formatTemplate">Formato Personalizzato:</label>
+            <input type="text" id="formatTemplate" value="{number} [{title}]({link})">
+        </div>
+
+        <button id="exportAndCopyBtn" class="btn" style="width:100%; padding: 15px; font-size: 18px;">Genera e Copia Risultato</button>
+        
+        <div class="controls">
+            <button id="manageDbBtn" class="btn btn-danger">Gestisci Database</button>
+            <button id="exportDbBtn" class="btn btn-secondary">Esporta Database</button>
+            <label for="importFile" class="btn btn-secondary">Importa Database</label>
+            <input type="file" id="importFile" accept=".json" style="display: none;">
+        </div>
+        
+        <div id="manageDbContainer" class="hidden">
+            <h2>Gestisci Database (<span id="dbCount">0</span> elementi)</h2>
+            <div id="dbList"></div>
+            <button id="deleteSelectedBtn" class="btn btn-danger">Elimina Selezionati</button>
+            <button id="closeDbBtn" class="btn btn-secondary">Chiudi</button>
+        </div>
+        
+        <div id="previewContainer" class="output-section hidden">
+            <h2>Anteprima (copiata negli appunti)</h2>
+            <div id="previewBox" class="preview-box"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

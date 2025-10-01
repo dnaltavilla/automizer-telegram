@@ -1,0 +1,154 @@
+body { 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+    background-color: #f0f2f5; 
+    color: #333; 
+    margin: 0; 
+    padding: 20px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: flex-start; 
+}
+
+.container { 
+    background-color: #ffffff; 
+    padding: 30px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    width: 100%; 
+    max-width: 700px; 
+}
+
+h1, h2 { 
+    text-align: center; 
+    color: #0088cc; 
+}
+
+hr { 
+    border: none; 
+    border-top: 1px solid #e0e0e0; 
+    margin: 25px 0; 
+}
+
+.form-group { 
+    margin-bottom: 15px; 
+}
+
+label { 
+    display: block; 
+    font-weight: bold; 
+    margin-bottom: 5px; 
+}
+
+input[type="text"] { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    box-sizing: border-box; 
+    font-size: 16px; 
+}
+
+#formatTemplate { 
+    font-family: monospace; 
+    color: #c41a1a; 
+    font-weight: bold; 
+    background-color: #f3f3f3; 
+}
+
+.btn { 
+    display: inline-block; 
+    padding: 10px 15px; 
+    border: none; 
+    border-radius: 5px; 
+    background-color: #0088cc; 
+    color: white; 
+    font-size: 16px; 
+    cursor: pointer; 
+    text-align: center; 
+    transition: background-color 0.3s; 
+}
+
+.btn:hover { 
+    background-color: #0077b5; 
+}
+
+.btn-secondary { background-color: #6c757d; }
+.btn-danger { background-color: #d9534f; }
+.controls { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        
+.output-section, #manageDbContainer { 
+    margin-top: 25px; 
+    border: 1px solid #e0e0e0; 
+    padding: 20px; 
+    border-radius: 8px; 
+}
+
+.preview-box { 
+    border: 2px solid #0088cc; 
+    padding: 15px; 
+    border-radius: 5px; 
+    min-height: 100px; 
+    background: #fdfdff; 
+}
+        
+#bulkLoadContainer { 
+    background-color: #f0f7ff; 
+    border: 1px solid #0088cc; 
+    padding: 20px; 
+    border-radius: 8px; 
+}
+
+#bulkLoadContainer textarea { 
+    width: 100%; 
+    height: 120px; 
+    margin-bottom: 10px; 
+    padding: 10px; 
+    box-sizing: border-box; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+}
+
+.bulk-columns { 
+    display: flex; 
+    gap: 20px; 
+}
+
+.bulk-columns > div { flex: 1; }
+        
+#dbList { 
+    max-height: 300px; 
+    overflow-y: auto; 
+    border: 1px solid #ddd; 
+    padding: 10px; 
+    border-radius: 5px; 
+    margin-bottom: 15px; 
+}
+
+.db-item { 
+    display: flex; 
+    align-items: center; 
+    padding: 5px; 
+    border-bottom: 1px solid #eee; 
+}
+
+.db-item input[type="checkbox"] { 
+    margin-right: 10px; 
+}
+
+.db-item label { 
+    font-weight: normal; 
+    margin-bottom: 0; 
+}
+
+.db-item small { 
+    color: #888; 
+    margin-left: auto; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+    max-width: 150px; 
+}
+
+.hidden { 
+    display: none; 
+}
